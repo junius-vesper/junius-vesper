@@ -4,6 +4,8 @@ Muse 是 Meta 的个人 AI 助手。**新用户在加入 Muse 后 48 小时内**
 
 ## Code: `9XQCJ1`
 
+剩余名额：**30**（2026-12-26 更新）
+
 ### 怎么兑
 
 **手机 App（iPhone / Android）**
@@ -27,6 +29,8 @@ Muse 是 Meta 的个人 AI 助手。**新用户在加入 Muse 后 48 小时内**
 Muse is Meta's personal AI assistant. If you are a new user, redeem an invite code **within 48 hours of joining Muse** and both of us can receive Muse tokens. The token amount and eligibility are shown on the invitation and redemption screens.
 
 ## Code: `9XQCJ1`
+
+Slots remaining: **30** (updated 2026-12-26)
 
 **Mobile app:** Open **Settings → Redeem referral code**, enter `9XQCJ1`, and confirm.
 
