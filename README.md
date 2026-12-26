@@ -36,4 +36,4 @@ Slots remaining: **29** (updated 2026-12-26)
 
 **Web:** Open **Settings → General → Usage → Redeem invite code**, enter `9XQCJ1`, and confirm.
 
-The redemption entry is only available during the first 48 hours after joining. The result shown on the redemption screen is final29
+The redemption entry is only available during the first 48 hours after joining. The result shown on the redemption screen is final.
