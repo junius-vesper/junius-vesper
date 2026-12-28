@@ -4,7 +4,7 @@ Muse 是 Meta 的个人 AI 助手。**新用户在加入 Muse 后 48 小时内**
 
 ## Code: `9XQCJ1`
 
-剩余名额：**29**（2026-12-26 更新）
+剩余名额：**28**（2026-12-28 更新）
 
 ### 怎么兑
 
@@ -20,7 +20,7 @@ Muse 是 Meta 的个人 AI 助手。**新用户在加入 Muse 后 48 小时内**
 2. 打开 **Settings → General → Usage → Redeem invite code**
 3. 输入 `9XQCJ1` 并确认
 
-> 注意：兑现入口只在新用户加入后的 48 小时内可用，过期后入口会消失。兑现结果以页面显示为准。
+> 注意：兑现入口只在新用加入后的 48 小时内可用，过期后入口会消失。兑现结果以页面显示为准。
 
 ---
 
@@ -30,7 +30,7 @@ Muse is Meta's personal AI assistant. If you are a new user, redeem an invite co
 
 ## Code: `9XQCJ1`
 
-Slots remaining: **29** (updated 2026-12-26)
+Slots remaining: **28** (updated 2026-12-28)
 
 **Mobile app:** Open **Settings → Redeem referral code**, enter `9XQCJ1`, and confirm.
 
